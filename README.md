@@ -111,22 +111,6 @@
 
 ---
 
-### 🏆 Achievements & Highlights
-- 🎖️ **[ACHIEVEMENT 1]** - [Description/Year]
-- 🎖️ **[ACHIEVEMENT 2]** - [Description/Year]
-- 🎖️ **[ACHIEVEMENT 3]** - [Description/Year]
-- 📜 **Certifications**: [LIST YOUR CERTIFICATIONS]
-
----
-
-### ⚡ Fun Facts About Me
-- 🎮 I love **[HOBBY 1]** and **[HOBBY 2]** in my free time
-- 🎓 Fun fact: **[ONE INTERESTING THING ABOUT YOU]**
-- 🎵 Currently vibing to: **[MUSIC GENRE/ARTIST]**
-- ☕ Coffee enthusiast starting every coding session with a ☕
-
----
-
 <div align="center">
   
 ### 📈 Always learning, always growing! 🚀
